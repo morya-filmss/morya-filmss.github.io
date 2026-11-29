@@ -14,8 +14,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Morya Filmss home">
-      <span class="brand-mark">MF</span>
-      <span><strong>MORYA FILMSS</strong><small>& PHOTOGRAPHY</small></span>
+      <img class="brand-logo" src="assets/morya-filmss-logo.webp" alt="Morya Filmss & Photography logo">
     </a>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="nav">
@@ -69,13 +68,48 @@
         <div><div class="section-kicker">SELECTED MOMENTS</div><h2>Our <em>Portfolio</em></h2></div>
         <p>A glimpse into the stories we've had the joy to capture.</p>
       </div>
-      <div class="gallery">
-        <figure class="gallery-item tall"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding couple holding hands"><figcaption><b>THE WEDDING</b><small>Love in every frame</small></figcaption></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" alt="Bride and groom wedding portrait"><figcaption><b>THE PORTRAIT</b><small>Forever begins here</small></figcaption></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85" alt="Wedding celebration details"><figcaption><b>THE DETAILS</b><small>Little things, big memories</small></figcaption></figure>
-        <figure class="gallery-item wide"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85" alt="Wedding celebration"><figcaption><b>THE CELEBRATION</b><small>Moments that stay</small></figcaption></figure>
+      <div class="gallery-filters" aria-label="Filter portfolio">
+        <button class="filter-btn active" data-filter="all">ALL WORK</button>
+        <button class="filter-btn" data-filter="wedding">WEDDINGS</button>
+        <button class="filter-btn" data-filter="portrait">PORTRAITS</button>
       </div>
-      <p class="gallery-note">Portfolio preview images are placeholders. Replace them with your own photographs before publishing.</p>
+      <div class="gallery">
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-01.webp" alt="The Wedding — Morya Filmss photography" data-full="assets/portfolio-01.webp"><figcaption><b>THE WEDDING</b><small>A promise, beautifully captured</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-02.webp" alt="Together Forever — Morya Filmss photography" data-full="assets/portfolio-02.webp"><figcaption><b>TOGETHER FOREVER</b><small>The beginning of always</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-03.webp" alt="Sacred Moments — Morya Filmss photography" data-full="assets/portfolio-03.webp"><figcaption><b>SACRED MOMENTS</b><small>A day full of blessings</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-04.webp" alt="A Quiet Moment — Morya Filmss photography" data-full="assets/portfolio-04.webp"><figcaption><b>A QUIET MOMENT</b><small>Love in every frame</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-05.webp" alt="The Couple — Morya Filmss photography" data-full="assets/portfolio-05.webp"><figcaption><b>THE COUPLE</b><small>Two hearts, one story</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-06.webp" alt="The Celebration — Morya Filmss photography" data-full="assets/portfolio-06.webp"><figcaption><b>THE CELEBRATION</b><small>A memory to keep</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-07.webp" alt="Timeless Love — Morya Filmss photography" data-full="assets/portfolio-07.webp"><figcaption><b>TIMELESS LOVE</b><small>Classic black & white</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-08.webp" alt="The Promise — Morya Filmss photography" data-full="assets/portfolio-08.webp"><figcaption><b>THE PROMISE</b><small>An intimate frame</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-09.webp" alt="Forever — Morya Filmss photography" data-full="assets/portfolio-09.webp"><figcaption><b>FOREVER</b><small>A timeless portrait</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-10.webp" alt="The Ceremony — Morya Filmss photography" data-full="assets/portfolio-10.webp"><figcaption><b>THE CEREMONY</b><small>Traditions and emotions</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-11.webp" alt="The Couple Portrait — Morya Filmss photography" data-full="assets/portfolio-11.webp"><figcaption><b>THE COUPLE PORTRAIT</b><small>A story in two smiles</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-12.webp" alt="The Celebration — Morya Filmss photography" data-full="assets/portfolio-12.webp"><figcaption><b>THE CELEBRATION</b><small>Together in the spotlight</small></figcaption></figure>
+        <figure class="gallery-item" data-category="wedding"><img loading="lazy" src="assets/portfolio-13.webp" alt="Cinematic Moment — Morya Filmss photography" data-full="assets/portfolio-13.webp"><figcaption><b>CINEMATIC MOMENT</b><small>Close to forever</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-14.webp" alt="Bridal Portrait — Morya Filmss photography" data-full="assets/portfolio-14.webp"><figcaption><b>BRIDAL PORTRAIT</b><small>Grace in every detail</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-15.webp" alt="Bridal Portrait — Morya Filmss photography" data-full="assets/portfolio-15.webp"><figcaption><b>BRIDAL PORTRAIT</b><small>Elegance, naturally</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-16.webp" alt="The Bride — Morya Filmss photography" data-full="assets/portfolio-16.webp"><figcaption><b>THE BRIDE</b><small>A graceful frame</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-17.webp" alt="A Behind-The-Scenes Moment — Morya Filmss photography" data-full="assets/portfolio-17.webp"><figcaption><b>A BEHIND-THE-SCENES MOMENT</b><small>The little moments matter</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-18.webp" alt="Monochrome Elegance — Morya Filmss photography" data-full="assets/portfolio-18.webp"><figcaption><b>MONOCHROME ELEGANCE</b><small>A timeless look</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-19.webp" alt="Bridal Details — Morya Filmss photography" data-full="assets/portfolio-19.webp"><figcaption><b>BRIDAL DETAILS</b><small>Beauty in the details</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-20.webp" alt="The Bridal Look — Morya Filmss photography" data-full="assets/portfolio-20.webp"><figcaption><b>THE BRIDAL LOOK</b><small>Every detail tells a story</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-21.webp" alt="Portrait Session — Morya Filmss photography" data-full="assets/portfolio-21.webp"><figcaption><b>PORTRAIT SESSION</b><small>Poise and tradition</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-22.webp" alt="Black & White — Morya Filmss photography" data-full="assets/portfolio-22.webp"><figcaption><b>BLACK & WHITE</b><small>A classic portrait</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-23.webp" alt="Traditional Portrait — Morya Filmss photography" data-full="assets/portfolio-23.webp"><figcaption><b>TRADITIONAL PORTRAIT</b><small>A moment of grace</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-24.webp" alt="Outdoor Portrait — Morya Filmss photography" data-full="assets/portfolio-24.webp"><figcaption><b>OUTDOOR PORTRAIT</b><small>Natural light, natural beauty</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-25.webp" alt="Outdoor Portrait — Morya Filmss photography" data-full="assets/portfolio-25.webp"><figcaption><b>OUTDOOR PORTRAIT</b><small>A little sunshine</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-26.webp" alt="The Bride — Morya Filmss photography" data-full="assets/portfolio-26.webp"><figcaption><b>THE BRIDE</b><small>Grace from every angle</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-27.webp" alt="Bridal Beauty — Morya Filmss photography" data-full="assets/portfolio-27.webp"><figcaption><b>BRIDAL BEAUTY</b><small>Golden hour glow</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-28.webp" alt="The Bride — Morya Filmss photography" data-full="assets/portfolio-28.webp"><figcaption><b>THE BRIDE</b><small>A cinematic portrait</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-29.webp" alt="Bridal Portrait — Morya Filmss photography" data-full="assets/portfolio-29.webp"><figcaption><b>BRIDAL PORTRAIT</b><small>The glow of celebration</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-30.webp" alt="Bridal Details — Morya Filmss photography" data-full="assets/portfolio-30.webp"><figcaption><b>BRIDAL DETAILS</b><small>A beautiful memory</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-31.webp" alt="The Details — Morya Filmss photography" data-full="assets/portfolio-31.webp"><figcaption><b>THE DETAILS</b><small>An intimate moment</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-32.webp" alt="Traditional Portrait — Morya Filmss photography" data-full="assets/portfolio-32.webp"><figcaption><b>TRADITIONAL PORTRAIT</b><small>Beautifully timeless</small></figcaption></figure>
+        <figure class="gallery-item" data-category="portrait"><img loading="lazy" src="assets/portfolio-33.webp" alt="The Bride — Morya Filmss photography" data-full="assets/portfolio-33.webp"><figcaption><b>THE BRIDE</b><small>A portrait to remember</small></figcaption></figure>
+      </div>
+      <p class="gallery-note">A selection of photographs captured by Morya Filmss & Photography.</p>
+      <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Close image">×</button><img src="" alt="Expanded portfolio photograph"></div>
     </section>
 
     <section class="quote-band">
@@ -103,7 +137,7 @@
   </main>
 
   <footer class="footer">
-    <a class="brand" href="#home"><span class="brand-mark">MF</span><span><strong>MORYA FILMSS</strong><small>& PHOTOGRAPHY</small></span></a>
+    <a class="brand" href="#home" aria-label="Morya Filmss home"><img class="brand-logo footer-logo" src="assets/morya-filmss-logo.webp" alt="Morya Filmss & Photography logo"></a>
     <p>Capturing moments. Creating memories.</p>
     <div class="footer-bottom"><span>© <span id="year"></span> Morya Filmss & Photography</span><a href="https://www.instagram.com/morya_filmss/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="#home">BACK TO TOP ↑</a></div>
   </footer>
